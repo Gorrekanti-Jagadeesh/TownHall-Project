@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  background: #f5f5f0;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.header h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.2rem;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.header h1 em {
+  font-style: italic;
+  color: #0F6E56;
+}
+
+.header p {
+  margin-top: 0.4rem;
+  font-size: 14px;
+  color: #888;
+  font-weight: 300;
+}
+
+/* Card */
+.card {
+  max-width: 640px;
+  margin: 0 auto 2rem;
+  background: #fff;
+  border: 0.5px solid #e0e0d8;
+  border-radius: 14px;
+  padding: 1.5rem;
+}
+
+.card-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #999;
+  margin-bottom: 0.75rem;
+}
+
+/* Textarea */
+textarea {
+  width: 100%;
+  resize: vertical;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #1a1a1a;
+  background: #f9f9f7;
+  border: 0.5px solid #e0e0d8;
+  border-radius: 8px;
+  padding: 0.875rem 1rem;
+  outline: none;
+  box-sizing: border-box;
+}
+
+textarea:focus {
+  border-color: #0F6E56;
+  box-shadow: 0 0 0 3px rgba(15, 110, 86, 0.08);
+}
+
+/* Buttons */
+button {
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 13px;
+  padding: 0.4rem 1rem;
+  transition: opacity 0.15s;
+}
+
+.btn-primary {
+  background: #0F6E56;
+  color: #E1F5EE;
+  padding: 0.5rem 1.4rem;
+  font-size: 14px;
+}
+
+.btn-primary:hover { background: #085041; }
+.btn-primary:disabled { background: #5DCAA5; cursor: not-allowed; opacity: 0.7; }
+
+.btn-edit {
+  background: #f9f9f7;
+  color: #555;
+  border: 0.5px solid #e0e0d8;
+}
+
+.btn-edit:hover { background: #f0f0ec; }
+
+.btn-delete {
+  background: #FCEBEB;
+  color: #A32D2D;
+  border: 0.5px solid #F09595;
+}
+
+.btn-delete:hover { background: #f7d8d8; }
+
+.btn-save {
+  background: #0F6E56;
+  color: #E1F5EE;
+}
+
+.btn-save:disabled { background: #5DCAA5; cursor: not-allowed; opacity: 0.7; }
+
+.btn-cancel {
+  background: #f9f9f7;
+  color: #888;
+  border: 0.5px solid #e0e0d8;
+}
+
+/* Divider */
+.divider {
+  max-width: 640px;
+  margin: 0 auto 1.5rem;
+  height: 0.5px;
+  background: #e0e0d8;
+}
+
+/* Posts section */
+.posts-section {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.posts-header {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #999;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.posts-count {
+  background: #f0f0ec;
+  border: 0.5px solid #e0e0d8;
+  border-radius: 20px;
+  padding: 1px 8px;
+  font-size: 11px;
+  color: #aaa;
+}
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  padding: 2.5rem;
+  background: #fff;
+  border: 0.5px dashed #e0e0d8;
+  border-radius: 14px;
+}
+
+.empty-state p { font-size: 14px; color: #bbb; margin: 0; }
+
+/* Post card */
+.post {
+  background: #fff;
+  border: 0.5px solid #e0e0d8;
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.post-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.post-badge {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background: #E1F5EE;
+  color: #085041;
+  border: 0.5px solid #5DCAA5;
+}
+
+.post-time {
+  font-size: 12px;
+  color: #bbb;
+}
+
+.post-content {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #1a1a1a;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0 0 0.75rem;
+}
+
+.post-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.edit-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.6rem;
+}
+
+.edit-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+/* Status text */
+.status-text {
+  font-size: 13px;
+}
+
+.status-safe   { color: #0F6E56; }
+.status-error  { color: #E24B4A; }
+.status-warn   { color: #EF9F27; }
+.status-muted  { color: #888; }
